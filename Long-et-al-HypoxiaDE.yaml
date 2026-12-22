@@ -1,0 +1,13 @@
+prefix: "Long-et-al-HypoxiaDE"
+
+Txdb: "danRer11.txdb"
+TEannotation: "danRer11.rmgr"
+TEclassification: "danRer11.TEclassification.RData"
+GeneNameTranscriptEquivalence: "gene-longest-isoform-equivalence.eq"
+DEanalysisTable: "Long-et-al-HypoxiaDE.tsv"
+
+flankingRegionSize: 1000
+FocusOnRegions: ["upstream","downstream"]
+TEorientationAwareForJaccardCalculation: "T"
+TEorders: "LINE,SINE,DNA,LTR"
+TElevel: "TEfam"

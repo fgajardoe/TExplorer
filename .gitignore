@@ -1,0 +1,18 @@
+# Ignore all files by default
+*
+
+# Keep directories so Git can recurse
+!*/
+
+# Keep pipeline code and config
+!.gitignore
+!README.md
+!Snakefile
+!*.yaml
+!*.yml
+!*.R
+!*.r
+
+# Ignore generated and heavy directories
+data/
+.snakemake/
